@@ -2,7 +2,7 @@
 
 **Diskey** is a local-first Android digital wellbeing and app-restriction application built with **Kotlin**, **Jetpack Compose**, **Room**, and **Supabase**. It helps users measure screen time honestly, enforce intentional focus sessions and daily app budgets, and build healthier digital habits without intrusive ads, trackers, or unnecessary data collection.
 
-> **Portfolio Showcase Notice:** This repository showcases Diskey's user experience, engineering design, verified screenshots, and a signed development preview APK. The complete application source code remains in a separate private repository.
+> **Portfolio & Preview Notice:** This public repository contains Diskey's product documentation, verified UI screenshots, and a development-preview APK on GitHub Releases for evaluation and testing. Diskey's application source code remains proprietary and private (not open-source). See [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) for terms.
 
 ---
 
@@ -10,12 +10,13 @@
 
 - [Project Introduction](#project-introduction)
 - [Application Screenshots](#application-screenshots)
+- [Demo Video](#demo-video)
 - [Features (Implemented vs. Planned)](#features-implemented-vs-planned)
 - [Technology Stack](#technology-stack)
 - [Development Overview](#development-overview)
 - [Challenges & Engineering Work](#challenges--engineering-work)
 - [Try Development Preview APK](#try-development-preview-apk)
-- [Project Status & Demo](#project-status--demo)
+- [Project Status](#project-status)
 - [Documentation](#documentation)
 - [Contact](#contact)
 
@@ -34,39 +35,50 @@ Standard phone screen-time timers are easy to dismiss mid-habit, while many thir
 
 ## Application Screenshots
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Highlights Dashboard</strong><br />
-        <img src="screenshots/dashboard.png" alt="Diskey Highlights Dashboard" width="260" /><br />
-        <sub>Daily screen-time gauge, remaining allowance, quick lock/bonus actions, and live per-app activity.</sub>
-      </td>
-      <td align="center" width="50%">
-        <strong>Focus Controls &amp; Session Timer</strong><br />
-        <img src="screenshots/focus-sessions.png" alt="Diskey Focus Controls and Session Timer" width="260" /><br />
-        <sub>Switch between App Lock and Device Lock, choose presets, configure custom durations, and toggle Strict Mode or 60s Emergency Bypass.</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Navigation Drawer</strong><br />
-        <img src="screenshots/navigation-drawer.png" alt="Diskey Navigation Drawer" width="260" /><br />
-        <sub>Structured access to Highlights, App Limits &amp; Controls, Approvals, Downtime, Focus Profiles, Safety, and Screen Time Insights.</sub>
-      </td>
-      <td align="center" width="50%">
-        <strong>Settings &amp; Discipline Defaults</strong><br />
-        <img src="screenshots/settings.png" alt="Diskey Settings and Protection Status" width="260" /><br />
-        <sub>Manage themes, daily focus targets, session/break lengths, notification cues, and permission status.</sub>
-      </td>
-    </tr>
-  </table>
-</div>
+> Actual Android screenshots captured from Diskey (personal account details redacted for privacy).
 
-1. **[Highlights Dashboard](screenshots/dashboard.png)** — Tracks daily screen time toward a configured goal ring, surfaces focus streaks, provides quick lock/bonus pills, and lists per-app usage statuses.
-2. **[Focus Controls & Session Timer](screenshots/focus-sessions.png)** — Lets users configure App Lock vs. Device Lock sessions, pick presets (`Deep Work`, `Pomodoro`, `Study`, `Coding`), set timers, and enable Strict Mode or emergency bypass allowances.
-3. **[Navigation Drawer](screenshots/navigation-drawer.png)** — Connects overview dashboards, schedules, downtime controls, profiles, and insights in a unified Material 3 navigation hierarchy.
-4. **[Settings & Protection Defaults](screenshots/settings.png)** — Allows users to switch `Light` / `Dark` / `System Default` themes, adjust daily defaults, and inspect Accessibility and restricted-app protection status.
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <strong>Highlights Dashboard</strong><br /><br />
+      <a href="screenshots/dashboard.png">
+        <img src="screenshots/dashboard.png" alt="Diskey Highlights Dashboard" width="250" />
+      </a><br /><br />
+      <sub>Monitor daily screen-time progress toward your goal ring, check remaining budget and streaks, use quick lock or bonus controls, and review per-app usage activity.</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <strong>Focus Controls &amp; Session Timer</strong><br /><br />
+      <a href="screenshots/focus-sessions.png">
+        <img src="screenshots/focus-sessions.png" alt="Diskey Focus Controls and Session Timer" width="250" />
+      </a><br /><br />
+      <sub>Configure App Lock or Device Lock modes, select focus presets (Deep Work, Pomodoro, Study, Coding), set custom durations, and toggle Strict Mode or 60s Emergency Bypass.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <strong>Navigation Drawer</strong><br /><br />
+      <a href="screenshots/navigation-drawer.png">
+        <img src="screenshots/navigation-drawer.png" alt="Diskey Navigation Drawer" width="250" />
+      </a><br /><br />
+      <sub>Quickly navigate between Overview (Highlights, App Limits, Approvals), Schedules &amp; Controls (Downtime, Device Lock, Focus Profiles, Safety), and Screen Time Insights.</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <strong>Settings &amp; Discipline Defaults</strong><br /><br />
+      <a href="screenshots/settings.png">
+        <img src="screenshots/settings.png" alt="Diskey Settings and Protection Status" width="250" />
+      </a><br /><br />
+      <sub>Switch between Light, Dark, and System Default themes, set daily focus targets and session/break defaults, configure audio/notification cues, and check Accessibility enforcement status.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Demo Video
+
+> **Walkthrough Video Coming Soon:** A recorded application demo video has not been published yet.
+
+When available, this section will feature a **1–2 minute Android walkthrough** demonstrating Diskey's Highlights dashboard, Controls and app restriction setup, active Focus Sessions, Scheduled Downtime, and Settings/account controls. View the planned recording outline in [`demo/README.md`](demo/README.md).
 
 ---
 
@@ -127,19 +139,20 @@ Standard phone screen-time timers are easy to dismiss mid-habit, while many thir
 
 ## Try Development Preview APK
 
-> **Not an Official Google Play Release:** Diskey is currently under active development and is **not** available on the Google Play Store. A signed development preview APK is attached to the Showcase [Releases](https://github.com/viru015/Diskey-Showcase/releases) page for demonstration and evaluation only.
+> **Not an Official Google Play Release:** Diskey is currently under active development and is **not** available on the Google Play Store. A signed development-preview APK (`app-release.apk`) is attached to the Showcase [Releases](https://github.com/viru015/Diskey-Showcase/releases/tag/v1.0.0) page strictly for personal evaluation and testing without warranties.
 
-- **Important Installation Notes:**
+- **Important Installation & Licensing Notes:**
   - Direct APK sideloads (especially via messaging apps or browsers) may trigger Android / Google Play Protect warnings because Diskey declares `BIND_ACCESSIBILITY_SERVICE`. Do **not** disable Google Play Protect.
   - Review every requested permission and Diskey's in-app disclosure carefully before enabling optional permissions.
   - Always verify the **SHA-256 checksum** published on the Release page before installing.
+  - Downloading or testing the preview APK does not grant rights to copy, modify, reverse-engineer, redistribute, or commercially use Diskey (see [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md)).
 
 ---
 
-## Project Status & Demo
+## Project Status
 
-- **Status:** Core features implemented and verified via automated unit/lint/release checks; hardware OEM QA and Google Play Internal Testing preparation remain in progress.
-- **Demo Video Plan:** [`demo/README.md`](demo/README.md) documents the planned 1–2 minute walkthrough sequence (no video uploaded yet).
+- **Status:** Core features implemented and verified via automated unit, lint, and release checks; physical multi-OEM hardware QA and Google Play Internal Testing preparation remain in progress.
+- **License & Ownership:** Proprietary software (Copyright © 2026 Ashirvad Singh); documentation and screenshots only in this showcase repository, plus a preview APK for evaluation under [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md).
 
 ---
 
