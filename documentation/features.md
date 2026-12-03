@@ -8,6 +8,11 @@ This document outlines Diskey's capabilities for end users and portfolio reviewe
 
 ## 1. Implemented Features
 
+### Always Blocked Apps with Weekly Commitment *(v1.2.0.1)*
+- **Always-On App Blocking:** Select distracting apps that stay restricted independently of Focus Sessions, App Lock, Device Lock, Daily Limits, and Scheduled Downtime.
+- **Sunday Editing Window & Read-Only Weekdays:** Modifications open exclusively during Sunday in the configured local timezone, require explicit confirmation before locking immediately for the upcoming week, and render read-only Monday–Saturday.
+- **Monday 00:00 Weekly Reset & 3/Week Emergency Access:** Weekly reset boundary resets **3 × 60-second app-scoped Emergency Access** activations while preserving committed Always Blocked apps, protecting essential system apps, and logging confirmation diffs, emergency activations, and weekly resets.
+
 ### Monthly Screen-Time Commitment & Weekly Bonus System *(v1.1.0.1)*
 - **Calendar-Month Self-Control Budget:** Lock in a daily screen-time budget (`1h`, `2h`, `3h`, `4h`, or custom `30m`–`12h`) through explicit confirmation until the 1st of the following calendar month.
 - **Weekly Bonus Extensions (`3 × 10m`):** Receive up to three +10-minute bonus extensions per weekly cycle (resetting every Monday at `00:00` local timezone) applied to the current day only without permanently altering the monthly committed allowance.

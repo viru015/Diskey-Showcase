@@ -2,6 +2,30 @@
 
 Public changelog of user-visible milestones and verified updates for **Diskey – Key to All Your Distractions.**
 
+## [1.2.0.1] — Always Blocked Apps with Weekly Commitment (2026-12-03)
+
+**Highlights**
+- Added **Always Blocked Apps with Weekly Commitment** for continuous 24/7 app restrictions independent from Focus Sessions, App Lock, Device Lock, Daily Limits, and Monthly Commitment budgets.
+- Attached the verified signed release APK (`com.viru.lockin`, `versionName 1.2.0.1`, `versionCode 3`) to GitHub Releases.
+
+**New Features**
+- **Sunday-Only Editing & Weekly Commitment Lock:** Dedicated Always Blocked screen with app icons, search, `All`/`Selected`/`Unselected` filters, `Select All`/`Clear Selection`, upcoming commitment preview, explicit confirmation lock, and Monday–Saturday read-only protection.
+- **Monday 00:00 Weekly Reset & Timezone Safeguards:** Anchored to configured local timezone with monotonic clock protection so timezone switches or clock rollbacks do not open extra editing windows or multiply quotas.
+- **3/Week App-Scoped Emergency Access (60s):** Up to three 60-second single-app emergency accesses per week with explicit confirmation, live countdown notification, automatic restriction restoration, and full edit/emergency/reset history logs.
+- **Clear Precedence & Essential-App Protection:** Diskey and critical system components (Phone, Emergency Dialer, Launcher, System UI, Keyboard, Installer, Permission Controller) stay protected from selection and lockout; Always Blocked enforces above Focus Session bypasses and Daily Limits.
+
+**Improvements**
+- Fixed narrow-screen `+10m Bonus` wrapping on the Highlights dashboard.
+- Improved Monthly Commitment detail hierarchy (Committed Base vs. Today's Bonus vs. Effective Budget) and Session History mode/interruption badges.
+- Added manual Refresh action with non-blocking progress feedback to the App Lock picker.
+
+**Verification**
+- **Unit Tests:** `22` suites, `127` automated tests passed (`0` failures, `0` errors, `0` skipped).
+- **Lint & Signed Build:** Android Lint, `assembleRelease`, and `apksigner` certificate verification passed (`com.viru.lockin`, `versionCode 3`, `versionName 1.2.0.1`).
+- **Physical-Device Testing:** Not executed on attached hardware in this environment (`adb devices -l` empty).
+
+---
+
 ## [1.1.0.1] — Monthly Screen-Time Commitment & Controls UI Overhaul (2026-12-03)
 
 **Highlights**
