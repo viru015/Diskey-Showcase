@@ -1,39 +1,34 @@
 # Diskey – Key to All Your Distractions.
 
-**Diskey** is a modern, privacy-focused Android digital wellbeing application designed to help individuals manage daily screen time, reduce impulsive app switching, and build sustainable digital habits.
+**Diskey** is a local-first Android digital wellbeing and app-restriction application built with **Kotlin**, **Jetpack Compose**, **Room**, and **Supabase**. It helps users measure screen time honestly, enforce intentional focus sessions and daily app budgets, and build healthier digital habits without intrusive ads, trackers, or unnecessary data collection.
 
-> **Portfolio Showcase Notice:** This public repository showcases Diskey's product design, user-facing features, and verified screenshots. The full Android source code and compiled binaries remain private and proprietary.
+> **Portfolio Showcase Notice:** This repository showcases Diskey's user experience, engineering design, verified screenshots, and a signed development preview APK. The complete application source code remains in a separate private repository.
 
 ---
 
 ## Navigation
 
-- [The Problem](#the-problem)
-- [What Diskey Does](#what-diskey-does)
+- [Project Introduction](#project-introduction)
 - [Application Screenshots](#application-screenshots)
-- [Core Features (Implemented vs. Planned)](#core-features-implemented-vs-planned)
+- [Features (Implemented vs. Planned)](#features-implemented-vs-planned)
 - [Technology Stack](#technology-stack)
-- [Development Status](#development-status)
+- [Development Overview](#development-overview)
+- [Challenges & Engineering Work](#challenges--engineering-work)
+- [Try Development Preview APK](#try-development-preview-apk)
+- [Project Status & Demo](#project-status--demo)
 - [Documentation](#documentation)
-- [Interested in Diskey?](#interested-in-diskey)
-- [Developer Attribution](#developer-attribution)
+- [Contact](#contact)
 
 ---
 
-## The Problem
+## Project Introduction
 
-Modern smartphones make constant context switching effortless. Built-in timers are often easy to dismiss mid-habit, while many wellness tools either require aggressive root workarounds, expose personal data to advertising networks, or lack clear, intentional safeguards during focused work and rest periods.
+### The Problem Diskey Addresses
+Standard phone screen-time timers are easy to dismiss mid-habit, while many third-party blocker apps rely on invasive permissions, heavy background polling, or third-party ad/analytics SDKs. Users trying to focus often lose momentum to constant context switching—or struggle to balance strict lockouts with emergency phone access.
 
----
-
-## What Diskey Does
-
-Diskey operates on a **local-first** model that puts users directly in control of their device habits:
-
-- **Tracks Screen Time Transparently:** Displays daily screen-time totals, remaining daily allowances, and per-app activity breakdowns cleanly on a unified dashboard.
-- **Enforces User-Selected Boundaries:** Allows users to set focus timers, app restrictions, downtime windows, and daily per-app limits that help interrupt mindless app opening.
-- **Preserves Essential Safety:** Keeps emergency calling, system navigation, and an optional daily-limited emergency bypass accessible so safety is never compromised.
-- **Respects User Choice & Privacy:** Works fully offline in Guest Mode or with optional cloud backup, never embeds ad or analytics trackers, never tracks user location, and obtains explicit in-app consent before optional permissions are enabled.
+### What Diskey Does & Who Benefits
+- **What it does:** Diskey monitors local device usage via official Android APIs, enforces user-configured **App Lock**, **Device Lock**, **Daily Limits**, **Focus Sessions**, and **Scheduled Downtime**, and offers optional multi-device **Cloud Backup & Sync** alongside a 100% offline **Guest Mode**.
+- **Who benefits:** Students, engineers, professionals, and anyone looking for reliable, privacy-respecting boundaries around distracting apps while preserving emergency calling and transparent control over permissions.
 
 ---
 
@@ -45,100 +40,123 @@ Diskey operates on a **local-first** model that puts users directly in control o
       <td align="center" width="50%">
         <strong>Highlights Dashboard</strong><br />
         <img src="screenshots/dashboard.png" alt="Diskey Highlights Dashboard" width="260" /><br />
-        <sub>View daily screen time progress, quick focus lock controls, and live per-app usage activity.</sub>
+        <sub>Daily screen-time gauge, remaining allowance, quick lock/bonus actions, and live per-app activity.</sub>
       </td>
       <td align="center" width="50%">
         <strong>Focus Controls &amp; Session Timer</strong><br />
         <img src="screenshots/focus-sessions.png" alt="Diskey Focus Controls and Session Timer" width="260" /><br />
-        <sub>Configure App Lock or Device Lock modes, pick focus presets, set durations, and toggle Strict Mode or emergency bypass.</sub>
+        <sub>Switch between App Lock and Device Lock, choose presets, configure custom durations, and toggle Strict Mode or 60s Emergency Bypass.</sub>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <strong>Navigation &amp; Digital Wellbeing Hub</strong><br />
+        <strong>Navigation Drawer</strong><br />
         <img src="screenshots/navigation-drawer.png" alt="Diskey Navigation Drawer" width="260" /><br />
-        <sub>Navigate cleanly across Highlights, App Limits, Approvals, Downtime, Focus Profiles, Content &amp; Safety, and Screen Time Insights.</sub>
+        <sub>Structured access to Highlights, App Limits &amp; Controls, Approvals, Downtime, Focus Profiles, Safety, and Screen Time Insights.</sub>
       </td>
       <td align="center" width="50%">
-        <strong>Settings &amp; Protection Defaults</strong><br />
-        <img src="screenshots/settings.png" alt="Diskey Settings and Discipline Defaults" width="260" /><br />
-        <sub>Customize themes, daily focus targets, session lengths, audio/notification cues, and permission health status.</sub>
+        <strong>Settings &amp; Discipline Defaults</strong><br />
+        <img src="screenshots/settings.png" alt="Diskey Settings and Protection Status" width="260" /><br />
+        <sub>Manage themes, daily focus targets, session/break lengths, notification cues, and permission status.</sub>
       </td>
     </tr>
   </table>
 </div>
 
-### Screen-by-Screen Guide
-
-1. **[Highlights Dashboard](screenshots/dashboard.png)** — Users check their daily screen-time target ring, remaining allowance, focus streaks, quick lock/bonus actions, and per-app activity at a glance.
-2. **[Focus Controls & Session Timer](screenshots/focus-sessions.png)** — Users choose between App Lock and Device Lock, select focus presets (`Deep Work`, `Pomodoro`, `Study`, `Coding`), pick custom durations, and configure Strict Mode and daily emergency bypass limits.
-3. **[Navigation Drawer](screenshots/navigation-drawer.png)** — Provides categorized access to overview dashboards, schedules, downtime controls, profiles, safety settings, and screen-time insights.
-4. **[Settings & Protection Defaults](screenshots/settings.png)** — Lets users switch themes (`Light`, `Dark`, `System Default`), adjust default targets and break intervals, and monitor active protection and permission readiness.
+1. **[Highlights Dashboard](screenshots/dashboard.png)** — Tracks daily screen time toward a configured goal ring, surfaces focus streaks, provides quick lock/bonus pills, and lists per-app usage statuses.
+2. **[Focus Controls & Session Timer](screenshots/focus-sessions.png)** — Lets users configure App Lock vs. Device Lock sessions, pick presets (`Deep Work`, `Pomodoro`, `Study`, `Coding`), set timers, and enable Strict Mode or emergency bypass allowances.
+3. **[Navigation Drawer](screenshots/navigation-drawer.png)** — Connects overview dashboards, schedules, downtime controls, profiles, and insights in a unified Material 3 navigation hierarchy.
+4. **[Settings & Protection Defaults](screenshots/settings.png)** — Allows users to switch `Light` / `Dark` / `System Default` themes, adjust daily defaults, and inspect Accessibility and restricted-app protection status.
 
 ---
 
-## Core Features (Implemented vs. Planned)
+## Features (Implemented vs. Planned)
 
-### Implemented Functionality
+### Implemented Features
+- **App Lock & Device Lock:** Block selected distracting apps or all non-essential apps while explicitly safeguarding Phone and Emergency calling.
+- **Screen-Time Monitoring:** On-device usage summaries and per-app activity breakdowns via official Android usage APIs.
+- **Daily Application Limits & Fixed Lockouts:** Configurable per-app daily usage caps (midnight, custom, or rolling 24h resets) and quick fixed-duration lockouts persisted across restarts.
+- **Focus Sessions & Scheduled Downtime:** Presets, custom timers, recurring bedtime/study schedules, weekday masks, and ongoing foreground timer notifications.
+- **Strict Mode & Emergency Bypass:** Optional lock preventing early cancellations, balanced by a capped daily 60-second emergency bypass (`3/day`).
+- **Guest Mode & Google Sign-In:** 100% offline Guest Mode or optional **Google Sign-In** via **Browser OAuth 2.0 + PKCE**.
+- **Google Profile Integration & Cloud Backup:** Displays synced Google profile name and cached circular avatar (preserving custom names), with optional row-level isolated Supabase backup, restore preview, and self-service account deletion.
+- **Prominent Accessibility Disclosure:** In-app modal requiring explicit user agreement before opening Android Accessibility Settings (`canRetrieveWindowContent="false"`, `canPerformGestures="false"`).
 
-- **Highlights Dashboard & Screen Time Insights:** Daily usage ring, remaining allowance indicators, per-app usage summaries, focus stability tracking, and quick lock controls.
-- **App Lock, Device Lock & Focus Sessions:** Configurable session presets, custom timers, full-screen blocking shields, optional Strict Mode protections, and a capped daily emergency bypass with protected emergency dialer access.
-- **Per-App Time Limits & Lockouts:** Customizable daily app budgets with configurable reset windows, quick fixed-duration lockouts, recurring/overnight schedules, and pre-limit notifications.
-- **Downtime, Bedtime & Safety Controls:** Dedicated schedule presets, weekday selectors, school/work focus windows, local approval requests, and optional safety preferences.
-- **Offline Guest Mode & Optional Account Backup:** Local-first offline operation with optional cloud backup, multi-device restore previews, profile display, and account deletion support.
-- **Transparent Disclosures & Privacy Controls:** Clear in-app prominent disclosures with affirmative consent before optional system permissions are opened, zero ad/analytics SDKs, and no location tracking.
+### Planned / Pending Work
+- **Multi-OEM Hardware & UI Validation:** Extended physical-device testing across additional manufacturer ROMs (Xiaomi, Realme, Samsung, Pixel).
+- **Device Owner Package Suspension:** Deferred OS-level icon suspension (`DevicePolicyManager`) for dedicated managed test devices.
+- **Google Play Store Distribution & Demo Video:** Google Play Internal/Closed Testing rollout and recording a 1–2 minute walkthrough video ([`demo/README.md`](demo/README.md)). *(Purchase Approval and web/SafeSearch switches are local preference previews.)*
 
-### Planned Functionality
-
-- **Additional Hardware Validation:** Extended cross-device compatibility testing across varied Android manufacturer skins and battery-management policies.
-- **Managed Device Policy Enhancements:** Deeper package-suspension integration tailored for dedicated/managed test environments.
-- **Store Distribution Milestones:** Closed/internal testing rollout and public screenshot gallery expansion (light theme and blocking overlay views).
-
-> See [`documentation/features.md`](documentation/features.md) for the complete user-facing feature overview.
+> Detailed catalog: [`documentation/features.md`](documentation/features.md)
 
 ---
 
 ## Technology Stack
 
-| Area | Technologies |
+| Layer | Technologies |
 | --- | --- |
-| **Language** | Kotlin |
-| **User Interface** | Jetpack Compose, Material Design 3 |
-| **Local Storage** | Android Room, Preferences DataStore |
-| **Background & System Integration** | Android WorkManager, Alarm Scheduling, Foreground Services, System Usage & Accessibility APIs |
-| **Optional Cloud & Auth** | OAuth 2.0 (Browser Flow), Cloud Database & Auth Infrastructure, Android Keystore Encryption |
-| **Testing & Quality** | JUnit, AndroidX UI / Compose Testing, Android Lint |
+| **Language & UI** | Kotlin, Jetpack Compose, Material Design 3 |
+| **Android Platform** | Android SDK (API 26–37), Usage Stats, Accessibility Service, WorkManager, AlarmManager, Foreground Services, Device Admin |
+| **Local Storage & Crypto** | Room Database (SQLite), Preferences DataStore, Android Keystore (AES-GCM) |
+| **Cloud & Auth *(Optional)*** | Supabase (PostgreSQL Row-Level Security, REST Sync, Edge Functions), Google OAuth 2.0 (Browser PKCE Flow) |
+| **Verification** | JUnit 4, AndroidX / Compose UI Tests, Android Lint, R8 Release Shrinking |
 
-> See [`documentation/technology-stack.md`](documentation/technology-stack.md) for a high-level overview.
+> High-level stack summary: [`documentation/technology-stack.md`](documentation/technology-stack.md)
 
 ---
 
-## Development Status
+## Development Overview
 
-- **Current Phase:** Core application complete; undergoing release readiness, device compatibility verification, and distribution preparation.
-- **Availability:** Source code and application binaries are kept private during release preparation. Please refer to [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) for showcase usage terms.
+- **Application Architecture:** Local-first reactive Android architecture where UI screens observe state coordinators backed directly by local Room and DataStore persistence.
+- **Local Data Management:** All sessions, schedules, restriction rules, and audit logs save locally first so timers and blocks work cleanly offline.
+- **Cloud Integration & Authentication:** Optional Google Sign-In uses **Browser OAuth 2.0 + PKCE**, encrypts session tokens with Android Keystore, and synchronizes user-scoped backup snapshots under PostgreSQL Row-Level Security.
+- **App Restriction & Privacy:** Consented foreground package-transition checks detect blocked apps without reading screen content, messages, passwords, or keystrokes, while disabling location permissions and third-party ad/analytics SDKs.
+
+> Deep dive: [`documentation/development-overview.md`](documentation/development-overview.md) and [`documentation/security-and-privacy.md`](documentation/security-and-privacy.md)
+
+---
+
+## Challenges & Engineering Work
+
+- **Credential Manager Re-auth Failures → Browser OAuth + PKCE Migration:** Replaced Android Credential Manager authentication (which triggered repeated `[16] Account reauth failed` errors on physical hardware) with Browser OAuth 2.0 + PKCE, eliminating unnecessary auth SDK dependencies and improving sign-in reliability.
+- **Device Lock vs. Emergency Dialer Safety:** Closed bypass paths between the Emergency Dialer and Device Lockout screen by combining active call checks with launcher re-entry detection so emergency calling stays protected while exits re-lock immediately.
+- **OEM Background Restrictions & Process Restarts:** Paired foreground session services, alarm/WorkManager fallbacks, startup recovery checks, and user-granted blocking overlays to handle OEM background activity restrictions reliably.
+- **Permission Minimization & Policy Hardening:** Removed all Location features/permissions, enforced HTTPS-only transport, disabled window-content inspection in Accessibility metadata (`canRetrieveWindowContent="false"`), gated release debug logs, and added mandatory Prominent Disclosure consent before opening system settings.
+
+---
+
+## Try Development Preview APK
+
+> **Not an Official Google Play Release:** Diskey is currently under active development and is **not** available on the Google Play Store. A signed development preview APK is attached to the Showcase [Releases](https://github.com/viru015/Diskey-Showcase/releases) page for demonstration and evaluation only.
+
+- **Important Installation Notes:**
+  - Direct APK sideloads (especially via messaging apps or browsers) may trigger Android / Google Play Protect warnings because Diskey declares `BIND_ACCESSIBILITY_SERVICE`. Do **not** disable Google Play Protect.
+  - Review every requested permission and Diskey's in-app disclosure carefully before enabling optional permissions.
+  - Always verify the **SHA-256 checksum** published on the Release page before installing.
+
+---
+
+## Project Status & Demo
+
+- **Status:** Core features implemented and verified via automated unit/lint/release checks; hardware OEM QA and Google Play Internal Testing preparation remain in progress.
+- **Demo Video Plan:** [`demo/README.md`](demo/README.md) documents the planned 1–2 minute walkthrough sequence (no video uploaded yet).
 
 ---
 
 ## Documentation
 
-- [`documentation/features.md`](documentation/features.md) — High-level catalog of implemented and planned user features
-- [`documentation/technology-stack.md`](documentation/technology-stack.md) — High-level technical summary
+- [`documentation/features.md`](documentation/features.md) — Implemented vs. planned feature breakdown
+- [`documentation/technology-stack.md`](documentation/technology-stack.md) — Core Android, persistence, and cloud stack
+- [`documentation/development-overview.md`](documentation/development-overview.md) — High-level architecture and engineering challenges
+- [`documentation/security-and-privacy.md`](documentation/security-and-privacy.md) — Security controls, permissions disclosure, and honest APK threat model
+- [`demo/README.md`](demo/README.md) — Planned demonstration walkthrough
 - [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) — Showcase terms and proprietary source notice
 
 ---
 
-## Interested in Diskey?
+## Contact
 
-If you're interested in using Diskey, want to discuss the project, or have collaboration opportunities, feel free to contact me directly.
+If you're interested in using Diskey, discussing the project, or exploring collaboration opportunities, feel free to contact me.
 
-> **Availability Notice:** Diskey is still under development and is not currently publicly available for download or installation.
-
+- **Developer:** Ashirvad Singh ([**@viru015**](https://github.com/viru015))
 - **Email:** [ashirvadsingh015@gmail.com](mailto:ashirvadsingh015@gmail.com)
-
----
-
-## Developer Attribution
-
-Created and maintained by **Ashirvad Singh**.  
-For GitHub profile information, visit [**@viru015**](https://github.com/viru015).

@@ -2,44 +2,48 @@
 
 **Diskey – Key to All Your Distractions.**
 
-This document summarizes Diskey's user-facing capabilities at a high level, distinguishing between **Implemented** features currently in the application and **Planned** future enhancements.
+This document outlines Diskey's capabilities for end users and portfolio reviewers, clearly distinguishing **Implemented** features from **Planned / Preview** items.
 
 ---
 
 ## 1. Implemented Features
 
-### Highlights & Screen Time Tracking
-- **Daily Screen Time Summary:** Visual circular progress gauge displaying daily usage, remaining screen budget, daily focus progress, and active streak counters.
-- **Quick Controls:** One-tap actions to start immediate device locks, grant short time bonuses, or jump straight into focus presets.
-- **App Activity Breakdown:** Per-app usage totals showing allowed, limited, and blocked statuses clearly.
+### App Lock & Device Lock
+- **App Lock:** Restricts only the distracting applications chosen by the user while an active focus session, daily limit, or lockout is in effect.
+- **Device Lock:** Restricts all non-essential third-party applications during deep focus or bedtime sessions while safeguarding Phone calls, Emergency Dialer, launcher return handling, and keyboards.
 
-### Focus Sessions & Lock Modes
-- **App Lock Mode:** Blocks only user-selected distracting applications during an active session.
-- **Device Lock Mode:** Restricts non-essential applications during deep focus or bedtime windows while preserving Phone and Emergency calling.
-- **Session Presets & Custom Timers:** Built-in presets (`Deep Work`, `Pomodoro`, `Study`, `Coding`) alongside quick durations (`15m`–`90m`) and custom lengths.
-- **Strict Mode & Emergency Bypass:** Optional lock against casual cancellation paired with a daily-limited 60-second emergency bypass (`3/day`) for urgent access.
+### Screen-Time Monitoring & Highlights
+- **Daily Screen-Time Dashboard:** Displays real daily screen time alongside a circular progress indicator, remaining daily budget, focus minutes today, and streak tracking.
+- **Per-App Activity List:** Surfaces installed applications with today's usage duration and clear status indicators (`Allowed`, `Limited`, `Blocked`, or system-protected).
 
-### App Limits, Fixed Lockouts & Schedules
-- **Per-App Daily Limits:** Configurable daily limits with support for midnight, custom-time, or rolling 24-hour reset schedules and pre-limit warning alerts.
-- **Quick App Lockouts:** Temporary lockouts (`15m`, `30m`, `1h`, `2h`, `4h`, or custom duration) with live countdown displays.
-- **Recurring & Overnight Downtime:** Weekday-based schedules for bedtime, study, and school/work hours.
+### Daily Application Limits & Fixed Lockouts
+- **Per-App Daily Limits:** Assign custom daily screen-time budgets per app using midnight, custom-time, or rolling 24-hour reset windows, with pre-limit warning alerts.
+- **Fixed-Duration App Lockouts:** Lock individual apps immediately (`15m`, `30m`, `1h`, `2h`, `4h`, or custom duration) with live countdowns preserved across app restarts and reboots.
 
-### Approvals, Safety & Accessibility Transparency
-- **Approvals & Access Requests:** Structured local request workflow and optional parent/access PIN protection for non-strict sessions.
-- **Prominent Disclosure & Affirmative Consent:** Explicit in-app disclosure modal explaining what foreground transition information is used and why, requiring affirmative user agreement before opening system Accessibility settings.
-- **No Content Inspection:** Window content retrieval and gesture automation remain disabled; Diskey checks foreground package changes only to enforce user-configured blocks and does not read messages, passwords, or screen text.
+### Focus Sessions & Strict Mode
+- **Focus Sessions:** Built-in focus presets (`Deep Work`, `Pomodoro`, `Study`, `Coding`), customizable timers, and ongoing foreground timer notifications.
+- **Strict Mode:** Prevents pausing, canceling, or loosening restrictions mid-session until completion or scheduled expiration.
+- **Emergency Bypass:** Controlled **60-second** emergency unlock capped at a strict daily allowance (`3/day`) so urgent tasks remain reachable without breaking discipline.
 
-### Account Modes & Optional Cloud Backup
-- **Offline Guest Mode:** Full core focus, screen-time, and restriction capabilities without creating an account or sending data online.
-- **Optional Cloud Sync & Restore:** Sign-in support for backing up personal preferences, focus profiles, schedules, session summaries, and multi-device restore previews, with user-initiated account deletion.
+### Scheduled Downtime & Approvals
+- **Scheduled Downtime:** Bedtime and School/Study time presets with `S M T W T F S` weekday selectors and protected essential apps.
+- **Local Approvals & Access Code:** Local `"Ask for more time"` request queue and an optional 4–6 digit access code for non-strict Device Lock sessions.
 
-### Themes & Customization
-- **Material 3 Themes:** Persistent support for `Light`, `Dark`, and `System Default` themes alongside customizable focus targets, break durations, sound cues, and notifications.
+### Accounts, Profile Sync & Guest Mode
+- **Guest Mode:** 100% offline local-first operation without requiring sign-in or sending any personal data to servers.
+- **Google Sign-In (Browser OAuth + PKCE):** Optional sign-in using Google through the system browser / Chrome Custom Tabs.
+- **Google Profile Integration:** Displays the signed-in profile name, email (locally), and cached circular avatar across the header, drawer, dashboard, and settings, preserving custom display names unless refreshed.
+- **Cloud Backup & Synchronization:** Optional multi-device cloud backup and restore previews (with conflict checks and deletion sync) plus self-service in-app and web account deletion.
+
+### Accessibility Transparency & Theme Personalization
+- **Prominent Accessibility Disclosure:** Explicit in-app modal detailing foreground package-change detection (`canRetrieveWindowContent="false"`, `canPerformGestures="false"`) and requiring affirmative user consent before opening system settings.
+- **Themes & Defaults:** Persistent `Light`, `Dark`, and `System Default` themes, daily focus targets, default session/break durations, sound cues, and notifications.
 
 ---
 
-## 2. Planned Features
+## 2. Planned / Incomplete / Preview Items
 
-- **Expanded Multi-OEM Testing:** Additional verification across diverse Android OEM battery-optimization and background-execution environments.
-- **Managed Device Policy Support:** Optional package-suspension enhancements for dedicated/managed Android test devices.
-- **Public Distribution & Expanded Gallery:** Wider closed/internal testing channels and additional light-mode / active-lockout UI captures.
+- **Expanded Multi-OEM Hardware Validation:** Further testing across additional manufacturer battery and background execution policies.
+- **Device Owner Package Suspension:** Deferred deeper OS-level icon suspension (`DevicePolicyManager`) for dedicated managed test devices.
+- **Content & Safety Filter Previews:** Purchase Approval and web/SafeSearch preference switches are currently local UI/preference previews rather than active VPN or Play billing interceptors.
+- **Google Play Store Distribution & Demo Video:** Play Console closed/internal testing rollout and a recorded 1–2 minute walkthrough video in [`demo/README.md`](../demo/README.md) remain pending.
