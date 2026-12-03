@@ -2,12 +2,35 @@
 
 **Diskey** is a local-first Android digital wellbeing, screen-time awareness, and focus enforcement application designed to help users build consistent digital discipline without intrusive ads, behavioral trackers, or unnecessary permissions.
 
-> **Portfolio Showcase Notice:** This public repository is a **portfolio presentation showcase** for **Diskey v1.0 (Development Paused)**. Application source code, build scripts, signing keystores, backend configurations, and compiled binaries remain private and are **not** published in this repository. See [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) for terms.
+> **Portfolio Showcase Notice:** This public repository is a **portfolio presentation showcase** for **Diskey** (`v1.0` archival milestone, signed evaluation APK `v1.2.0.3`, development paused). It hosts documentation, privacy-redacted screenshots, a walkthrough video, and signed evaluation APKs under GitHub Releases. Diskey's complete source code, Gradle build configuration, signing keystores, backend implementations, and App Bundles (`AAB`) remain proprietary in a separate private repository and are **not** published here. See [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) for terms.
+
+---
+
+## Download & Installation (`v1.2.0.3` Latest)
+
+- **Latest Release:** [**Diskey v1.2.0.3**](https://github.com/viru015/Diskey-Showcase/releases/tag/v1.2.0.3)
+- **Direct Signed APK Download:** [**Download `Diskey-v1.2.0.3.apk`** (`2.17 MiB` / `2,273,305` bytes)](https://github.com/viru015/Diskey-Showcase/releases/download/v1.2.0.3/Diskey-v1.2.0.3.apk)
+- **Application ID:** `com.viru.lockin`
+- **Version Name / Version Code:** `1.2.0.3` / `5`
+- **Supported Android Versions:** Android 8.0+ (`minSdk 26`, `targetSdk 37`)
+- **APK SHA-256 Checksum:** `D4E3844759C7D1258B8B3282AA39C782AE779F4F4F4BA137221EED39AF293A27`
+
+### Installation Instructions
+1. Download **`Diskey-v1.2.0.3.apk`** from the [Diskey v1.2.0.3 release page](https://github.com/viru015/Diskey-Showcase/releases/tag/v1.2.0.3).
+2. Verify the downloaded SHA-256 checksum matches `D4E3844759C7D1258B8B3282AA39C782AE779F4F4F4BA137221EED39AF293A27` (`sha256sum` / `Get-FileHash`).
+3. Allow **Install unknown apps** when prompted and install `Diskey-v1.2.0.3.apk`, or install over USB with:
+   ```powershell
+   adb install -r Diskey-v1.2.0.3.apk
+   ```
+4. Launch **Diskey**, choose **Continue with Google** or **Continue as Guest**, and grant the requested permissions (`Usage Access`, `Display over other apps`, `Notifications`, and optional `Accessibility Service` after reviewing the in-app Prominent Disclosure).
+
+> **Sideloading & Google Play Protect Notice:** Direct browser or messaging APK installs requesting `BIND_ACCESSIBILITY_SERVICE` (used strictly for user-configured app restriction enforcement) may show an Android / Google Play Protect sideloading prompt while official Play Protect review / Google Play distribution is pending. Never disable Play Protect; use the verified checksum above or install locally via `adb install -r Diskey-v1.2.0.3.apk`.
 
 ---
 
 ## Navigation
 
+- [Download & Installation (`v1.2.0.3` Latest)](#download--installation-v1203-latest)
 - [Project Introduction](#project-introduction)
 - [The Problem Statement](#the-problem-statement)
 - [Main Features](#main-features)

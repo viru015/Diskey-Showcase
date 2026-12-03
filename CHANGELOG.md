@@ -2,11 +2,12 @@
 
 Public milestone summary for **Diskey – Key to All Your Distractions.**
 
-## [v1.0 — Final Portfolio Archive (Development Paused)] (2026-12-03)
+## [1.2.0.3] — Background App Guard Survival & Final v1.0 Portfolio Archive (2026-12-03)
 
-**Archival Summary**
+**Highlights**
+- Published signed evaluation APK **`Diskey-v1.2.0.3.apk`** (`com.viru.lockin`, `versionName 1.2.0.3`, `versionCode 5`, `2,273,305` bytes) on [Diskey-Showcase Releases](https://github.com/viru015/Diskey-Showcase/releases/tag/v1.2.0.3).
+- Fixed Always Locked / Always Blocked background enforcement when Diskey is removed from Android Recent Apps, improved Accessibility Service binding and cold-start storage hydration, fixed WorkManager worker scheduling churn, and preserved one-time initial setup, Monthly Commitment, App Lock, Device Lock, Strict Mode, and Emergency Bypass.
 - Preserved the completed **Diskey v1.0** portfolio showcase alongside verified hardware walkthrough media (`demo/diskey-final-demo.mp4`, `4m 46s`) and privacy-clean application screenshots.
-- Incorporated Always Blocked background App Guard survival across Recent Apps removal, one-time initial Always Blocked configuration, responsive stacked Weekly Always Blocked metadata cards, Monthly Screen-Time Commitment with 3 × 10-minute weekly bonuses, App Lock / Device Lock focus modes, and Browser OAuth 2.0 + PKCE optional cloud sync.
 - Marked active development as **paused** (`Version 1.0`, existing features preserved, future enhancements deferred).
 
 ---
