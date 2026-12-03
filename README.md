@@ -15,6 +15,7 @@
 - [Technology Stack](#technology-stack)
 - [Development Status](#development-status)
 - [Documentation](#documentation)
+- [Interested in Diskey?](#interested-in-diskey)
 - [Developer Attribution](#developer-attribution)
 
 ---
@@ -127,7 +128,17 @@ Diskey operates on a **local-first** model that puts users directly in control o
 
 ---
 
+## Interested in Diskey?
+
+If you're interested in using Diskey, want to discuss the project, or have collaboration opportunities, feel free to contact me directly.
+
+> **Availability Notice:** Diskey is still under development and is not currently publicly available for download or installation.
+
+- **Email:** [ashirvadsingh015@gmail.com](mailto:ashirvadsingh015@gmail.com)
+
+---
+
 ## Developer Attribution
 
 Created and maintained by **Ashirvad Singh**.  
-For showcase or portfolio inquiries, please refer to GitHub profile [**@viru015**](https://github.com/viru015).
+For GitHub profile information, visit [**@viru015**](https://github.com/viru015).
