@@ -1,15 +1,18 @@
-# Diskey — Demonstration Video
+# Diskey — Final Demonstration Video (`v1.0`)
 
-A short walkthrough video has not been recorded or uploaded to this showcase repository yet.
+[`diskey-final-demo.mp4`](diskey-final-demo.mp4) (`48.63 MiB` / `50,987,016` bytes, H.264/AAC, `4m 46s`) is a presentation-compressed copy of the real Android device screen recording demonstrating Diskey's completed **v1.0** feature set in action. *(Compressed from the original `121.85 MiB` hardware screen recording so it streams and downloads cleanly within GitHub's standard file-size limits without changing visual walkthrough content.)*
 
-When recorded, this folder will host or link to a **1–2 minute screen recording** demonstrating Diskey's core digital wellbeing workflow on an Android device.
+## Walkthrough Chapter Guide
 
-## Planned 1–2 Minute Recording Sequence
-
-1. **Open Diskey** — Launch the application (showing returning dashboard or first-launch Guest/Google choice).
-2. **Highlights Dashboard** — Showcase daily screen-time ring progress, remaining budget, quick focus controls, and per-app activity breakdown.
-3. **Controls** — Open the Controls tab to browse installed apps, search/filters, and protection readiness.
-4. **App Restriction Configuration** — Configure an app restriction, daily usage limit, or quick lockout duration.
-5. **Focus Session** — Start a Focus Session (App Lock or Device Lock), show the running timer/Strict Mode toggle, and demonstrate the blocking shield (plus Emergency Bypass safeguard).
-6. **Scheduled Downtime** — Show Bedtime / Downtime scheduling with weekday toggles and protected essential exceptions.
-7. **Settings & Account Integration** — Open Settings to show theme preferences, discipline defaults, Accessibility Prominent Disclosure transparency, and optional Google profile/backup integration.
+| Time | Feature Demonstrated |
+| --- | --- |
+| `00:00` | **Highlights Dashboard** — Daily screen-time progress ring, Monthly Commitment `+20m` bonus summary, quick actions, and app activity breakdown |
+| `00:08` | **Navigation Drawer** — Full navigation across Overview, Schedules & Controls, Insights & Activity, and System sections |
+| `00:11` | **Controls Dashboard** — Active App Lock summary, Monthly Commitment card, Always Blocked Weekly card, and installed apps list |
+| `00:16` | **Settings, Permissions & Sync** — Discipline defaults, Accessibility & Overlay readiness, Device Admin guidance, cloud backup history, and Accessibility Disclosure |
+| `00:26` | **Approvals & Access PIN** — Configuring a local 4-digit Parent Access Code (`FLAG_SECURE` screen protection hides PIN entry) |
+| `00:39` | **App Lock Picker** — `Clear Selection`, multi-select picker filters, selecting 8 distracting apps, and saving |
+| `01:15` | **Monthly Commitment & Report + Always Blocked List** — Detailed monthly budget report, weekly bonus history, 13 Always Blocked apps, and Sunday edit/reset logs |
+| `01:35` | **Strict Focus Session (App Lock)** — Setting a 1m custom Strict Deep Work session and launching blocked apps (`Clash of Clans`, `BGMI Air`), including **swiping Diskey from Android Recent Apps (`02:21`)** while Always Blocked / Strict blocking continues enforcing seamlessly |
+| `03:06` | **Session History & Strict Device Lock** — Recorded interruption counts, launching a 1m Strict Device Lock session, logging a `+15m` time request, verifying Phone dialer safeguard remains accessible, and activating 60s Emergency Bypass |
+| `04:18` | **Approvals & Activity Analytics** — Reviewing pending time requests, 7-day device screen-time bar chart, and Focus Stability Index (`60/100`) |

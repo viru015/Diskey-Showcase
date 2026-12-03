@@ -10,14 +10,13 @@ Diskey uses a modern native Android stack chosen for fast local enforcement, off
 
 | Technology | Category | Role in Diskey |
 | --- | --- | --- |
-| **Kotlin** | Language | Primary language for UI, business logic, persistence, and unit/UI tests |
-| **Jetpack Compose (Material 3)** | UI Toolkit | Declarative UI across Highlights, Controls, Schedules, Settings, and Lockout screens |
-| **Android SDK (API 26–37)** | Mobile Platform | Native `UsageStatsManager`, `PackageManager`, `AlarmManager`, `WorkManager`, `ForegroundService`, and `DeviceAdmin` integration |
-| **Room Database** | Local Persistence | Offline SQLite storage for sessions, presets, schedules, rules, lockouts, and audit records |
-| **Preferences DataStore & Android Keystore** | Settings & Security | Reactive user settings storage paired with AES-GCM hardware-backed token encryption |
-| **Android Accessibility Service** | Wellbeing Enforcement | Minimal, user-consented foreground package-transition detection (`canRetrieveWindowContent="false"`, `canPerformGestures="false"`) |
-| **Supabase** | Optional Cloud Backend | PostgreSQL storage with Row-Level Security, REST sync endpoints, and server-side account deletion |
-| **Google OAuth 2.0 (Browser PKCE)** | Authentication | Optional sign-in and profile metadata integration via system browser / Chrome Custom Tabs |
+| **Language & UI** | Kotlin, Jetpack Compose (Material 3) | Declarative UI across Highlights, Controls, Schedules, Settings, Analytics, and Lockout screens |
+| **Android Platform** | Android SDK (API 26–37) | Native Usage Stats, PackageManager, AlarmManager, WorkManager, Foreground Services, and Device Admin integration |
+| **Local Persistence** | Room Database | Offline SQLite storage for sessions, presets, schedules, rules, lockouts, commitments, and audit records |
+| **Settings & Security** | Preferences DataStore & Android Keystore | Reactive user preferences paired with hardware-backed AES-GCM encrypted token storage |
+| **Accessibility Guard** | Android Accessibility Service | Minimal, user-consented foreground package-transition detection with window-content inspection and gesture performance disabled |
+| **Optional Cloud Backend** | Supabase (PostgreSQL RLS + Edge Functions) | Optional isolated multi-device cloud backup and server-side account deletion |
+| **Authentication** | Google OAuth 2.0 (Browser PKCE) | Optional sign-in and profile metadata integration via system browser / Chrome Custom Tabs |
 
 ---
 

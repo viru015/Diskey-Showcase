@@ -8,9 +8,9 @@ This document outlines Diskey's capabilities for end users and portfolio reviewe
 
 ## 1. Implemented Features
 
-### Always Blocked Apps with Weekly Commitment *(v1.2.0.1)*
-- **Always-On App Blocking:** Select distracting apps that stay restricted independently of Focus Sessions, App Lock, Device Lock, Daily Limits, and Scheduled Downtime.
-- **Sunday Editing Window & Read-Only Weekdays:** Modifications open exclusively during Sunday in the configured local timezone, require explicit confirmation before locking immediately for the upcoming week, and render read-only Monday–Saturday.
+### Always Blocked Apps with Weekly Commitment *(v1.0 Archive)*
+- **Always-On App Blocking:** Select distracting apps that stay restricted independently of Focus Sessions, App Lock, Device Lock, Daily Limits, and Scheduled Downtime, with persistent background App Guard enforcement even when Diskey is swiped away from Android Recent Apps.
+- **One-Time Initial Setup, Sunday Editing & Read-Only Weekdays:** Supports a one-time initial configuration per account, after which modifications open exclusively during Sunday in the configured local timezone, lock upon confirmation, and render read-only Monday–Saturday.
 - **Monday 00:00 Weekly Reset & 3/Week Emergency Access:** Weekly reset boundary resets **3 × 60-second app-scoped Emergency Access** activations while preserving committed Always Blocked apps, protecting essential system apps, and logging confirmation diffs, emergency activations, and weekly resets.
 
 ### Monthly Screen-Time Commitment & Weekly Bonus System *(v1.1.0.1)*
@@ -51,9 +51,9 @@ This document outlines Diskey's capabilities for end users and portfolio reviewe
 
 ---
 
-## 2. Planned / Incomplete / Preview Items
+## 2. Deferred / Pending Items *(Development Paused at v1.0)*
 
-- **Expanded Multi-OEM Hardware Validation:** Further testing across additional manufacturer battery and background execution policies.
-- **Device Owner Package Suspension:** Deferred deeper OS-level icon suspension (`DevicePolicyManager`) for dedicated managed test devices.
-- **Content & Safety Filter Previews:** Purchase Approval and web/SafeSearch preference switches are currently local UI/preference previews rather than active VPN or Play billing interceptors.
-- **Google Play Store Distribution & Demo Video:** Play Console closed/internal testing rollout and a recorded 1–2 minute walkthrough video in [`demo/README.md`](../demo/README.md) remain pending.
+- **Expanded Multi-OEM Hardware Validation:** Further testing across additional manufacturer battery and background execution policies beyond initial Realme hardware and API 37 emulator runs.
+- **Device Owner Package Suspension:** Deferred OS-level icon suspension (`DevicePolicyManager`) for dedicated managed devices.
+- **Content & Safety Filter Previews:** Purchase Approval and web/SafeSearch preference switches are local UI/preference previews rather than active VPN or Play billing interceptors.
+- **Google Play Store Distribution:** Play Console testing/store distribution remains deferred while development is paused (a full physical-device walkthrough video is now published in [`demo/diskey-final-demo.mp4`](../demo/diskey-final-demo.mp4)).
