@@ -8,9 +8,14 @@ This document outlines Diskey's capabilities for end users and portfolio reviewe
 
 ## 1. Implemented Features
 
+### Monthly Screen-Time Commitment & Weekly Bonus System *(v1.1.0.1)*
+- **Calendar-Month Self-Control Budget:** Lock in a daily screen-time budget (`1h`, `2h`, `3h`, `4h`, or custom `30m`–`12h`) through explicit confirmation until the 1st of the following calendar month.
+- **Weekly Bonus Extensions (`3 × 10m`):** Receive up to three +10-minute bonus extensions per weekly cycle (resetting every Monday at `00:00` local timezone) applied to the current day only without permanently altering the monthly committed allowance.
+- **Monthly Progress Report:** Summarizes average daily screen time, monitored days within budget, monitoring-unavailable days, total bonus extensions used, and separate Emergency Bypass overrides.
+
 ### App Lock & Device Lock
-- **App Lock:** Restricts only the distracting applications chosen by the user while an active focus session, daily limit, or lockout is in effect.
-- **Device Lock:** Restricts all non-essential third-party applications during deep focus or bedtime sessions while safeguarding Phone calls, Emergency Dialer, launcher return handling, and keyboards.
+- **App Lock & Dedicated Picker:** Multi-select App Lock picker with search, `All` / `Selected` / `Unselected` filter pills, `Select All` / `Clear Selection`, and protected essential-app safeguards.
+- **Device Lock:** Restricts all non-essential third-party applications during deep focus or bedtime sessions while clearly outlining always-accessible essentials (Phone calls, Emergency Dialer, Launcher, Keyboard, Installer) and recovery options.
 
 ### Screen-Time Monitoring & Highlights
 - **Daily Screen-Time Dashboard:** Displays real daily screen time alongside a circular progress indicator, remaining daily budget, focus minutes today, and streak tracking.

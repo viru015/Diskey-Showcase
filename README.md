@@ -2,7 +2,7 @@
 
 **Diskey** is a local-first Android digital wellbeing and app-restriction application built with **Kotlin**, **Jetpack Compose**, **Room**, and **Supabase**. It helps users measure screen time honestly, enforce intentional focus sessions and daily app budgets, and build healthier digital habits without intrusive ads, trackers, or unnecessary data collection.
 
-> **Portfolio & Preview Notice:** This public repository contains Diskey's product documentation, verified UI screenshots, and a development-preview APK on GitHub Releases for evaluation and testing. Diskey's application source code remains proprietary and private (not open-source). See [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) for terms.
+> **Portfolio & Showcase Notice:** This public repository contains Diskey's product documentation, verified UI screenshots, and public release notes (`v1.1.0.1`). Diskey's application source code remains proprietary and private (not open-source), and release binaries/artifacts are never published here. See [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md) for terms.
 
 ---
 
@@ -15,7 +15,7 @@
 - [Technology Stack](#technology-stack)
 - [Development Overview](#development-overview)
 - [Challenges & Engineering Work](#challenges--engineering-work)
-- [Try Development Preview APK](#try-development-preview-apk)
+- [Releases & Public Changelog](#releases--public-changelog)
 - [Project Status](#project-status)
 - [Documentation](#documentation)
 - [Contact](#contact)
@@ -85,11 +85,12 @@ When available, this section will feature a **1–2 minute Android walkthrough**
 ## Features (Implemented vs. Planned)
 
 ### Implemented Features
-- **App Lock & Device Lock:** Block selected distracting apps or all non-essential apps while explicitly safeguarding Phone and Emergency calling.
+- **Monthly Screen-Time Commitment & Weekly Bonus System *(v1.1.0.1)*:** Lock in a personal daily screen-time budget (`1h`–`4h` or custom `30m`–`12h`) for the current calendar month with explicit confirmation, 3 × 10-minute weekly bonus extensions resetting every Monday at `00:00` local timezone, factual monthly progress reports, and separate emergency override tracking.
+- **App Lock & Device Lock *(v1.1.0.1)*:** Dedicated multi-select App Lock picker (`All`, `Selected`, `Unselected`, `Select All`, `Clear Selection`) for distracting apps, plus Device Lock safety panels safeguarding Phone, Emergency Dialer, Launcher, Keyboard, Installer, and Permissions.
 - **Screen-Time Monitoring:** On-device usage summaries and per-app activity breakdowns via official Android usage APIs.
-- **Daily Application Limits & Fixed Lockouts:** Configurable per-app daily usage caps (midnight, custom, or rolling 24h resets) and quick fixed-duration lockouts persisted across restarts.
-- **Focus Sessions & Scheduled Downtime:** Presets, custom timers, recurring bedtime/study schedules, weekday masks, and ongoing foreground timer notifications.
-- **Strict Mode & Emergency Bypass:** Optional lock preventing early cancellations, balanced by a capped daily 60-second emergency bypass (`3/day`).
+- **Daily Application Limits & Screen-Time Usage Lock *(v1.1.0.1)*:** Structured per-app configuration dialog featuring quick lockout duration previews (`15m`–`4h` or custom), daily usage progress tracking, Reset Policy explanations (midnight, custom hour, or rolling 24h), `Mon`–`Sun` weekday toggles, warning threshold previews, Strict Mode Lockout, Scheduled Lockouts, and Block during Focus & App Lock.
+- **Focus Controls & Scheduled Downtime *(v1.1.0.1)*:** Responsive narrow-screen Focus Controls layout, presets, custom timers, recurring bedtime/study schedules, and ongoing foreground timer notifications.
+- **Strict Mode & Emergency Bypass:** Optional lock preventing early cancellations, balanced by a capped daily 60-second emergency bypass (`3/day`) tracked separately from weekly bonus extensions.
 - **Guest Mode & Google Sign-In:** 100% offline Guest Mode or optional **Google Sign-In** via **Browser OAuth 2.0 + PKCE**.
 - **Google Profile Integration & Cloud Backup:** Displays synced Google profile name and cached circular avatar (preserving custom names), with optional row-level isolated Supabase backup, restore preview, and self-service account deletion.
 - **Prominent Accessibility Disclosure:** In-app modal requiring explicit user agreement before opening Android Accessibility Settings (`canRetrieveWindowContent="false"`, `canPerformGestures="false"`).
@@ -137,27 +138,23 @@ When available, this section will feature a **1–2 minute Android walkthrough**
 
 ---
 
-## Try Development Preview APK
+## Releases & Public Changelog
 
-> **Not an Official Google Play Release:** Diskey is currently under active development and is **not** available on the Google Play Store. A signed development-preview APK (`app-release.apk`) is attached to the Showcase [Releases](https://github.com/viru015/Diskey-Showcase/releases/tag/v1.0.0) page strictly for personal evaluation and testing without warranties.
-
-- **Important Installation & Licensing Notes:**
-  - Direct APK sideloads (especially via messaging apps or browsers) may trigger Android / Google Play Protect warnings because Diskey declares `BIND_ACCESSIBILITY_SERVICE`. Do **not** disable Google Play Protect.
-  - Review every requested permission and Diskey's in-app disclosure carefully before enabling optional permissions.
-  - Always verify the **SHA-256 checksum** published on the Release page before installing.
-  - Downloading or testing the preview APK does not grant rights to copy, modify, reverse-engineer, redistribute, or commercially use Diskey (see [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md)).
+- **Current Version:** **Diskey `v1.1.0.1`** ([Release Notes](https://github.com/viru015/Diskey-Showcase/releases/tag/v1.1.0.1) · [`CHANGELOG.md`](CHANGELOG.md))
+- **Distribution Policy:** This public showcase repository provides public release notes, product documentation, and verified screenshots only. Source code and compiled APK/AAB release binaries are never published in this repository.
 
 ---
 
 ## Project Status
 
-- **Status:** Core features implemented and verified via automated unit, lint, and release checks; physical multi-OEM hardware QA and Google Play Internal Testing preparation remain in progress.
-- **License & Ownership:** Proprietary software (Copyright © 2026 Ashirvad Singh); documentation and screenshots only in this showcase repository, plus a preview APK for evaluation under [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md).
+- **Status:** Core features (including the `v1.1.0.1` Monthly Screen-Time Commitment system and Controls UI/UX overhaul) implemented and verified via automated unit tests (`21` suites, `122` tests passing), lint, and release builds; physical multi-OEM hardware QA and Google Play Internal Testing preparation remain in progress.
+- **License & Ownership:** Proprietary software (Copyright © 2026 Ashirvad Singh); public showcase documentation, changelog, release notes, and screenshots only under [`LICENSE-NOTICE.md`](LICENSE-NOTICE.md).
 
 ---
 
 ## Documentation
 
+- [`CHANGELOG.md`](CHANGELOG.md) — Public versioned release history (`v1.1.0.1`, `v1.0.0`)
 - [`documentation/features.md`](documentation/features.md) — Implemented vs. planned feature breakdown
 - [`documentation/technology-stack.md`](documentation/technology-stack.md) — Core Android, persistence, and cloud stack
 - [`documentation/development-overview.md`](documentation/development-overview.md) — High-level architecture and engineering challenges
